@@ -1,0 +1,176 @@
+'2026-05-27 04:02:26 {main} INFO  c.u.m.m.MedicosServiceApplication - Starting MedicosServiceApplication using Java 17.0.12 with PID 30656 (D:\Descargas\Proyecto-Final-Programacion-3-master\Proyecto-Final-Programacion-3-master\Backend\Hospital_La_Bendicion_2026\Hospital_La_Bendicion\microservicios\medicos-service\target\classes started by Soporte in d:\Descargas\Proyecto-Final-Programacion-3-master\Proyecto-Final-Programacion-3-master\Backend\Hospital_La_Bendicion_2026\Hospital_La_Bendicion\microservicios\medicos-service)
+''2026-05-27 04:02:26 {main} INFO  c.u.m.m.MedicosServiceApplication - No active profile set, falling back to 1 default profile: "default"
+''2026-05-27 04:02:27 {main} INFO  o.s.c.c.c.ConfigServerConfigDataLoader - Fetching config from server at : http://localhost:8888
+''2026-05-27 04:02:27 {main} INFO  o.s.c.c.c.ConfigServerConfigDataLoader - Located environment: name=medicos-service, profiles=[default], label=null, version=null, state=null
+''2026-05-27 04:02:31 {main} INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+''2026-05-27 04:02:31 {main} INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 674 ms. Found 4 JPA repository interfaces.
+''2026-05-27 04:02:32 {main} INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=dcefd052-e706-38a5-9028-e5b5931e9798
+''2026-05-27 04:02:34 {main} INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8094 (http)
+''2026-05-27 04:02:34 {main} INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+''2026-05-27 04:02:34 {main} INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.54]
+''2026-05-27 04:02:35 {main} INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+''2026-05-27 04:02:35 {main} INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 7840 ms
+''2026-05-27 04:02:35 {main} INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+''2026-05-27 04:02:36 {main} INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@2d73767e
+''2026-05-27 04:02:36 {main} INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+''2026-05-27 04:02:36 {main} INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+''2026-05-27 04:02:37 {main} INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.49.Final
+''2026-05-27 04:02:37 {main} INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+''2026-05-27 04:02:39 {main} INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+''2026-05-27 04:02:39 {main} WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+''2026-05-27 04:02:39 {main} INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 16.13
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+''2026-05-27 04:02:42 {main} INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+''2026-05-27 04:02:42 {main} INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+''2026-05-27 04:02:43 {main} WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+''2026-05-27 04:02:44 {main} INFO  o.s.c.o.FeignClientFactoryBean - For 'AUTH-SERVICE' URL not provided. Will try picking an instance via load-balancing.
+''2026-05-27 04:02:47 {main} INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+''2026-05-27 04:02:47 {main} WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+''2026-05-27 04:02:47 {main} INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+''2026-05-27 04:02:47 {main} INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+''2026-05-27 04:02:47 {main} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-27 04:02:47 {main} INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+''2026-05-27 04:02:47 {main} INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+''2026-05-27 04:02:47 {main} INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+''2026-05-27 04:02:47 {main} INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+''2026-05-27 04:02:47 {main} INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+''2026-05-27 04:02:47 {main} INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+''2026-05-27 04:02:47 {main} INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+''2026-05-27 04:02:48 {main} INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+''2026-05-27 04:02:48 {main} INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+''2026-05-27 04:02:48 {main} INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+''2026-05-27 04:02:48 {main} INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1779876168717 with initial instances count: 4
+''2026-05-27 04:02:48 {main} INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application MEDICOS-SERVICE with eureka with status UP
+''2026-05-27 04:02:48 {main} INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1779876168742, current=UP, previous=STARTING]
+''2026-05-27 04:02:48 {DiscoveryClient-InstanceInfoReplicator-%d} INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MEDICOS-SERVICE/VITO:medicos-service:8094: registering service...
+''2026-05-27 04:02:48 {main} INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8094 (http) with context path '/'
+''2026-05-27 04:02:48 {main} INFO  o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 8094
+''2026-05-27 04:02:48 {DiscoveryClient-InstanceInfoReplicator-%d} INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MEDICOS-SERVICE/VITO:medicos-service:8094 - registration status: 204
+''2026-05-27 04:02:49 {main} INFO  c.u.m.m.MedicosServiceApplication - Started MedicosServiceApplication in 25.477 seconds (process running for 28.121)
+''2026-05-27 04:27:27 {main} INFO  c.u.m.m.MedicosServiceApplication - Starting MedicosServiceApplication using Java 17.0.12 with PID 22248 (D:\Descargas\Proyecto-Final-Programacion-3-master\Proyecto-Final-Programacion-3-master\Backend\Hospital_La_Bendicion_2026\Hospital_La_Bendicion\microservicios\medicos-service\target\classes started by Soporte in d:\Descargas\Proyecto-Final-Programacion-3-master\Proyecto-Final-Programacion-3-master\Backend\Hospital_La_Bendicion_2026\Hospital_La_Bendicion\microservicios\medicos-service)
+''2026-05-27 04:27:27 {main} INFO  c.u.m.m.MedicosServiceApplication - No active profile set, falling back to 1 default profile: "default"
+''2026-05-27 04:27:27 {main} INFO  o.s.c.c.c.ConfigServerConfigDataLoader - Fetching config from server at : http://localhost:8888
+''2026-05-27 04:27:27 {main} INFO  o.s.c.c.c.ConfigServerConfigDataLoader - Located environment: name=medicos-service, profiles=[default], label=null, version=null, state=null
+''2026-05-27 04:27:30 {main} INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+''2026-05-27 04:27:31 {main} INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 651 ms. Found 4 JPA repository interfaces.
+''2026-05-27 04:27:32 {main} INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=dcefd052-e706-38a5-9028-e5b5931e9798
+''2026-05-27 04:27:33 {main} INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8094 (http)
+''2026-05-27 04:27:33 {main} INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+''2026-05-27 04:27:33 {main} INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.54]
+''2026-05-27 04:27:33 {main} INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+''2026-05-27 04:27:33 {main} INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 6124 ms
+''2026-05-27 04:27:34 {main} INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+''2026-05-27 04:27:34 {main} INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@492c9892
+''2026-05-27 04:27:34 {main} INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+''2026-05-27 04:27:35 {main} INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+''2026-05-27 04:27:35 {main} INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.49.Final
+''2026-05-27 04:27:35 {main} INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+''2026-05-27 04:27:36 {main} INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+''2026-05-27 04:27:37 {main} WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+''2026-05-27 04:27:37 {main} INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 16.13
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+''2026-05-27 04:27:39 {main} INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+''2026-05-27 04:27:39 {main} INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+''2026-05-27 04:27:40 {main} WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+''2026-05-27 04:27:41 {main} INFO  o.s.c.o.FeignClientFactoryBean - For 'AUTH-SERVICE' URL not provided. Will try picking an instance via load-balancing.
+''2026-05-27 04:27:44 {main} INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+''2026-05-27 04:27:44 {main} WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+''2026-05-27 04:27:44 {main} INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+''2026-05-27 04:27:44 {main} INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+''2026-05-27 04:27:44 {main} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-27 04:27:44 {main} INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+''2026-05-27 04:27:44 {main} INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+''2026-05-27 04:27:44 {main} INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+''2026-05-27 04:27:44 {main} INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+''2026-05-27 04:27:44 {main} INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+''2026-05-27 04:27:44 {main} INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+''2026-05-27 04:27:44 {main} INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+''2026-05-27 04:27:45 {main} INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+''2026-05-27 04:27:45 {main} INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+''2026-05-27 04:27:45 {main} INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+''2026-05-27 04:27:45 {main} INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1779877665392 with initial instances count: 3
+''2026-05-27 04:27:45 {main} INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application MEDICOS-SERVICE with eureka with status UP
+''2026-05-27 04:27:45 {main} INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1779877665415, current=UP, previous=STARTING]
+''2026-05-27 04:27:45 {DiscoveryClient-InstanceInfoReplicator-%d} INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MEDICOS-SERVICE/VITO:medicos-service:8094: registering service...
+''2026-05-27 04:27:45 {main} INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8094 (http) with context path '/'
+''2026-05-27 04:27:45 {main} INFO  o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 8094
+''2026-05-27 04:27:45 {DiscoveryClient-InstanceInfoReplicator-%d} INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MEDICOS-SERVICE/VITO:medicos-service:8094 - registration status: 204
+''2026-05-27 04:27:45 {main} INFO  c.u.m.m.MedicosServiceApplication - Started MedicosServiceApplication in 21.706 seconds (process running for 23.788)
+''2026-05-27 04:31:27 {http-nio-8094-exec-2} INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+''2026-05-27 04:31:27 {http-nio-8094-exec-2} INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+''2026-05-27 04:31:27 {http-nio-8094-exec-2} INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 316 ms
+''2026-05-27 04:32:44 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-27 04:37:44 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-27 04:49:26 {main} INFO  c.u.m.m.MedicosServiceApplication - Starting MedicosServiceApplication using Java 17.0.12 with PID 34296 (D:\Descargas\Proyecto-Final-Programacion-3-master\Proyecto-Final-Programacion-3-master\Backend\Hospital_La_Bendicion_2026\Hospital_La_Bendicion\microservicios\medicos-service\target\classes started by Soporte in d:\Descargas\Proyecto-Final-Programacion-3-master\Proyecto-Final-Programacion-3-master\Backend\Hospital_La_Bendicion_2026\Hospital_La_Bendicion\microservicios\medicos-service)
+''2026-05-27 04:49:26 {main} INFO  c.u.m.m.MedicosServiceApplication - No active profile set, falling back to 1 default profile: "default"
+''2026-05-27 04:49:27 {main} INFO  o.s.c.c.c.ConfigServerConfigDataLoader - Fetching config from server at : http://localhost:8888
+''2026-05-27 04:49:27 {main} INFO  o.s.c.c.c.ConfigServerConfigDataLoader - Located environment: name=medicos-service, profiles=[default], label=null, version=null, state=null
+''2026-05-27 04:49:31 {main} INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+''2026-05-27 04:49:32 {main} INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 1483 ms. Found 4 JPA repository interfaces.
+''2026-05-27 04:49:34 {main} INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=dcefd052-e706-38a5-9028-e5b5931e9798
+''2026-05-27 04:49:37 {main} INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8094 (http)
+''2026-05-27 04:49:37 {main} INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+''2026-05-27 04:49:37 {main} INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.54]
+''2026-05-27 04:49:37 {main} INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+''2026-05-27 04:49:37 {main} INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 10764 ms
+''2026-05-27 04:49:41 {main} INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+''2026-05-27 04:49:52 {main} INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@a44effb
+''2026-05-27 04:49:52 {main} INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+''2026-05-27 04:49:53 {main} INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+''2026-05-27 04:49:55 {main} INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.49.Final
+''2026-05-27 04:49:55 {main} INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+''2026-05-27 04:50:01 {main} INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+''2026-05-27 04:50:03 {main} WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+''2026-05-27 04:50:04 {main} INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 16.13
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+''2026-05-27 04:50:21 {main} INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+''2026-05-27 04:50:21 {main} INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+''2026-05-27 04:50:24 {main} WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+''2026-05-27 04:50:26 {main} INFO  o.s.c.o.FeignClientFactoryBean - For 'AUTH-SERVICE' URL not provided. Will try picking an instance via load-balancing.
+''2026-05-27 04:50:43 {main} INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+''2026-05-27 04:50:44 {main} WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+''2026-05-27 04:50:45 {main} INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+''2026-05-27 04:50:46 {main} INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+''2026-05-27 04:50:46 {main} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-27 04:50:47 {main} INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+''2026-05-27 04:50:47 {main} INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+''2026-05-27 04:50:47 {main} INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+''2026-05-27 04:50:47 {main} INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+''2026-05-27 04:50:47 {main} INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+''2026-05-27 04:50:47 {main} INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+''2026-05-27 04:50:47 {main} INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+''2026-05-27 04:50:55 {main} INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+''2026-05-27 04:50:55 {main} INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+''2026-05-27 04:50:55 {main} INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+''2026-05-27 04:50:55 {main} INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1779879055578 with initial instances count: 2
+''2026-05-27 04:50:55 {main} INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application MEDICOS-SERVICE with eureka with status UP
+''2026-05-27 04:50:55 {main} INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1779879055594, current=UP, previous=STARTING]
+''2026-05-27 04:50:55 {DiscoveryClient-InstanceInfoReplicator-%d} INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MEDICOS-SERVICE/VITO:medicos-service:8094: registering service...
+''2026-05-27 04:50:56 {DiscoveryClient-InstanceInfoReplicator-%d} INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MEDICOS-SERVICE/VITO:medicos-service:8094 - registration status: 204
+''2026-05-27 04:50:56 {main} INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8094 (http) with context path '/'
+''2026-05-27 04:50:56 {main} INFO  o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 8094
+''2026-05-27 04:50:59 {main} INFO  c.u.m.m.MedicosServiceApplication - Started MedicosServiceApplication in 97.532 seconds (process running for 99.908)
+''2026-05-27 04:55:48 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-27 05:00:48 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-27 05:05:48 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-27 05:10:48 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-27 05:15:48 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+'
